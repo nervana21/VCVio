@@ -626,6 +626,7 @@ public import VCVio.OracleComp.QueryTracking.RandomOracle.JointPotential
 public import VCVio.OracleComp.QueryTracking.RandomOracle.JointPotential.EagerSubgraph
 public import VCVio.OracleComp.QueryTracking.RandomOracle.JointPotential.EagerSubgraph.Run
 public import VCVio.OracleComp.QueryTracking.RandomOracle.JointPotential.Subgraph
+public import VCVio.OracleComp.QueryTracking.RandomOracle.LinearHazard
 public import VCVio.OracleComp.QueryTracking.RandomOracle.LoggedRun
 public import VCVio.OracleComp.QueryTracking.RandomOracle.MarkedReplies
 public import VCVio.OracleComp.QueryTracking.RandomOracle.MarkedReplies.Cost
