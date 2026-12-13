@@ -2,6 +2,7 @@ module  -- shake: keep-all --deprecated_module: ignore
 
 public import VCVio.Algorithms.ComplementaryChecksum.Basic
 public import VCVio.Algorithms.Encoding
+public import VCVio.Algorithms.Encoding.Framing
 public import VCVio.Algorithms.FirstSuccess.Basic
 public import VCVio.Algorithms.IndexedChain.Basic
 public import VCVio.Algorithms.IndexedChain.Witnesses
@@ -14,6 +15,7 @@ public import VCVio.CryptoFoundations.AKE.UAKE.Defs
 public import VCVio.CryptoFoundations.AKE.UAKE.Party
 public import VCVio.CryptoFoundations.AKE.UAKE.Runtime
 public import VCVio.CryptoFoundations.AKE.UAKE.Transcript
+public import VCVio.CryptoFoundations.AdaptorSignatureAlg
 public import VCVio.CryptoFoundations.AggregateSignatureAlg
 public import VCVio.CryptoFoundations.AggregateSignatureAlg.Synchronized
 public import VCVio.CryptoFoundations.AsymmEncAlg.Defs
@@ -201,6 +203,7 @@ public import VCVio.CryptoFoundations.HardnessAssumptions.KeyedHash.ITSR
 public import VCVio.CryptoFoundations.HardnessAssumptions.NoisyLearning
 public import VCVio.CryptoFoundations.HardnessAssumptions.OneMoreDLog
 public import VCVio.CryptoFoundations.HardnessAssumptions.OneWay
+public import VCVio.CryptoFoundations.HardnessAssumptions.OracleDiffieHellman
 public import VCVio.CryptoFoundations.HardnessAssumptions.PairingDLog
 public import VCVio.CryptoFoundations.HardnessAssumptions.SDH
 public import VCVio.CryptoFoundations.HardnessAssumptions.SXDH
@@ -317,6 +320,7 @@ public import VCVio.CryptoFoundations.MerkleTree.Salted.Extract
 public import VCVio.CryptoFoundations.MerkleTree.Salted.Extraction
 public import VCVio.CryptoFoundations.MerkleTree.Salted.HalfPreimage
 public import VCVio.CryptoFoundations.MerkleTree.Salted.Instability
+public import VCVio.CryptoFoundations.MultiSignatureAlg
 public import VCVio.CryptoFoundations.PRF
 public import VCVio.CryptoFoundations.PRF.Asymptotic
 public import VCVio.CryptoFoundations.PRF.DomainTransport
@@ -997,6 +1001,8 @@ public import VCVio.Schemes.Schnorr.AGM.Simulation
 public import VCVio.Schemes.Schnorr.AGM.Soundness
 public import VCVio.Schemes.Schnorr.BoundedChallenges
 public import VCVio.Schemes.Schnorr.ChallengeRestriction
+public import VCVio.Schemes.Schnorr.KeyTweak
+public import VCVio.Schemes.Schnorr.Quotient
 public import VCVio.Schemes.Schnorr.SigmaProtocol
 public import VCVio.Schemes.Schnorr.Signature
 public import VCVio.Schemes.Schnorr.Transforms

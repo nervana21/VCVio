@@ -3,6 +3,7 @@ module  -- shake: keep-all --deprecated_module: ignore
 public import VCVioTest.AKE.UAKE.ExperimentFixtures
 public import VCVioTest.AKE.UAKE.TranscriptFixtures
 public import VCVioTest.AdaptiveTrialCount
+public import VCVioTest.Algorithms.Framing
 public import VCVioTest.Algorithms.Hash
 public import VCVioTest.AnswerTapeAdaptedUnion
 public import VCVioTest.Asymptotics.Negligible
@@ -23,6 +24,7 @@ public import VCVioTest.CryptoFoundations.FiatShamirWithAbortCanary
 public import VCVioTest.CryptoFoundations.FiatShamirWithAbortInstance
 public import VCVioTest.CryptoFoundations.FujisakiOkamotoOneWay
 public import VCVioTest.CryptoFoundations.KEMAno
+public import VCVioTest.CryptoFoundations.KeyTree
 public import VCVioTest.CryptoFoundations.KeyedHashCovering
 public import VCVioTest.CryptoFoundations.LeftOrRight
 public import VCVioTest.CryptoFoundations.MerkleTreeCacheRefinement
@@ -348,6 +350,7 @@ public import VCVioTest.Schemes.OOPSAGM
 public import VCVioTest.Schemes.Pedersen.Generic
 public import VCVioTest.Schemes.ProximityAGM
 public import VCVioTest.Schemes.Schnorr.ChallengeRestriction
+public import VCVioTest.Schemes.Schnorr.KeyTweak
 public import VCVioTest.Schemes.Schnorr.Transforms
 public import VCVioTest.Schemes.SchnorrAGM
 public import VCVioTest.Schemes.SynchronizedPSAGM
