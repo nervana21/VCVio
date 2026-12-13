@@ -204,6 +204,7 @@ public import VCVio.CryptoFoundations.HardnessAssumptions.OneWay
 public import VCVio.CryptoFoundations.HardnessAssumptions.PairingDLog
 public import VCVio.CryptoFoundations.HardnessAssumptions.SDH
 public import VCVio.CryptoFoundations.HardnessAssumptions.SXDH
+public import VCVio.CryptoFoundations.HardnessAssumptions.SessionExtraction
 public import VCVio.CryptoFoundations.HardnessAssumptions.TweakableHash.Collection
 public import VCVio.CryptoFoundations.HardnessAssumptions.TweakableHash.FinalValidity
 public import VCVio.CryptoFoundations.HardnessAssumptions.TweakableHash.OpenPREFromTCRDSPR
