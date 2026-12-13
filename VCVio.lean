@@ -639,6 +639,7 @@ public import VCVio.OracleComp.QueryTracking.RandomOracle.PairedValue.MixedCap
 public import VCVio.OracleComp.QueryTracking.RandomOracle.PairedValue.Ordinary
 public import VCVio.OracleComp.QueryTracking.RandomOracle.PairedValue.Presence
 public import VCVio.OracleComp.QueryTracking.RandomOracle.PairedValue.ProjectedHits
+public import VCVio.OracleComp.QueryTracking.RandomOracle.Potential
 public import VCVio.OracleComp.QueryTracking.RandomOracle.Presampling
 public import VCVio.OracleComp.QueryTracking.RandomOracle.ProbeEps
 public import VCVio.OracleComp.QueryTracking.RandomOracle.Programming
