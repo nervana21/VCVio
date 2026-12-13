@@ -160,6 +160,7 @@ public import VCVio.CryptoFoundations.GroupModel.LinearFunctional.LazyCover
 public import VCVio.CryptoFoundations.GroupModel.LinearFunctional.LazyExecution
 public import VCVio.CryptoFoundations.GroupModel.LinearFunctional.LazyTable
 public import VCVio.CryptoFoundations.GroupModel.LinearFunctional.Masking
+public import VCVio.CryptoFoundations.GroupModel.LinearFunctional.MultiAffine
 public import VCVio.CryptoFoundations.GroupModel.LinearFunctional.Probability
 public import VCVio.CryptoFoundations.GroupModel.LinearFunctional.SourceExecution
 public import VCVio.CryptoFoundations.GroupModel.LinearFunctional.SourceGroups
