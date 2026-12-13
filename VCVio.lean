@@ -199,6 +199,7 @@ public import VCVio.CryptoFoundations.HardnessAssumptions.KeyedHash.Covering
 public import VCVio.CryptoFoundations.HardnessAssumptions.KeyedHash.CoveringEval
 public import VCVio.CryptoFoundations.HardnessAssumptions.KeyedHash.ITSR
 public import VCVio.CryptoFoundations.HardnessAssumptions.NoisyLearning
+public import VCVio.CryptoFoundations.HardnessAssumptions.OneMoreDLog
 public import VCVio.CryptoFoundations.HardnessAssumptions.OneWay
 public import VCVio.CryptoFoundations.HardnessAssumptions.PairingDLog
 public import VCVio.CryptoFoundations.HardnessAssumptions.SDH
